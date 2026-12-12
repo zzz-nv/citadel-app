@@ -7,7 +7,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-0078D4" alt="platform" />
   <img src="https://img.shields.io/github/v/release/zzz-nv/citadel-app?label=release&color=blue" alt="release" />
-  <img src="https://img.shields.io/github/downloads/zzz-nv/citadel-app/total?label=downloads&color=blue" alt="downloads" />
   <img src="https://img.shields.io/github/license/zzz-nv/citadel-app?label=license&color=green" alt="license" />
   <img src="https://img.shields.io/badge/Electron-43-47848F" alt="electron" />
   <img src="https://img.shields.io/badge/Next.js-16-black" alt="next" />
